@@ -1,0 +1,29 @@
+# Flask and Extensions
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+Flask-Migrate
+Flask-JWT-Extended
+Flask-Bcrypt
+
+# Data Processing
+numpy
+pandas
+pytz
+
+# Optimization
+pyomo
+ortools
+
+# Calendar and Email
+icalendar
+python-dotenv
+
+# AI/LLM
+google-generativeai
+
+# Production Server
+gunicorn
+
+# Production Database Drivers
+pg8000  # PostgreSQL (pure Python, works with Cloud SQL)
