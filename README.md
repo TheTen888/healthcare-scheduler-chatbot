@@ -1,5 +1,5 @@
 # Healthcare Scheduler AI Agent
-
+![Smart Scheduling Workflow](workflow_bluestone.jpg)
 ## Project Overview
 
 An intelligent provider scheduling platform designed to optimize daily and acute visit management using LLMs (Google Gemini), Python, and React.
