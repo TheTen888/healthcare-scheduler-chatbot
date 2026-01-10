@@ -1,5 +1,6 @@
 # Healthcare Scheduler AI Agent
-<img width="5633" height="1950" alt="workflow_bluestone" src="https://github.com/user-attachments/assets/cf37df14-f805-4222-a986-841b2745a688" />
+<img width="6071" height="1950" alt="workflow_bluestone" src="https://github.com/user-attachments/assets/34ec7dc1-53c8-4c32-b260-111ea1e2947b" />
+
 
 ## Project Overview
 
